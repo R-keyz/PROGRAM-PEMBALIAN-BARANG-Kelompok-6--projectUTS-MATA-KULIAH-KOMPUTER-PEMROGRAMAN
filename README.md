@@ -17,9 +17,9 @@ pembelian dan menampilkan hasilnya ke layar.
 ## Overview
 Program pembelian barang dibuat untuk membantu perusahaan atau toko untuk menghitung struk pembelian konsumen, berlaku untuk informasi pembelian yang spesifik
 
-Program ini dibangun menggunakan bahasa Java dengan menerapkan konsep Object-Oriented Programming (OOP) yang terdiri dari tiga kelas utama:
-  1. Barang – berupa model data untuk menyimpan barang pembeli serta untuk mengatur dan menghitung barang yang ada dalam program. 
-  2. Pembeli – berupa model data pembeli yang akan digunakan untuk mengatur barang-barang yang dibeli dan menampilkan barang tersebut 
-  3. Main – menjadi pusat program tempat pengguna memasukkan nama pembeli, nama barang, harga barang serta jumlah barang
+Program ini dibangun menggunakan bahasa Java dengan menerapkan konsep Object-Oriented Programming (OOP) yang terdiri dari tiga kelas utama diantaranya barang, pembeli, dan main:
+  1. Kelas Barang – berupa model data untuk menyimpan barang pembeli serta untuk mengatur dan menghitung barang yang ada dalam program. 
+  2. Kelas Pembeli – berupa model data pembeli yang akan digunakan untuk mengatur barang-barang yang dibeli dan menampilkan barang tersebut 
+  3. Kelas Main – menjadi pusat program tempat pengguna memasukkan nama pembeli, nama barang, harga barang serta jumlah barang
 
 Melalui program ini, konsumen akan mengetahui barang apa saja yang dibeli beserta jumlah dan harga yang telah di total atau per item 
