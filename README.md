@@ -1,4 +1,4 @@
-# PROGRAM-PEMBALIAN-BARANG-Kelompok-6--projectUTS-MATA-KULIAH-KOMPUTER-PEMROGRAMAN
+# PROGRAM-PEMBELIAN-BARANG-Kelompok-6--projectUTS-MATA-KULIAH-KOMPUTER-PEMROGRAMAN
 
 ## Studi Kasus
 Budi ingin membuat program pembelian barang menggunakan bahasa pemrograman Java dengan menerapkan konsep encapsulation pada atribut-atribut yang
@@ -15,12 +15,11 @@ pembelian dan menampilkan hasilnya ke layar.
 ---
 
 ## Overview
-Program Sistem Gaji Karyawan dibuat untuk membantu perusahaan dalam menghitung gaji pokok, tunjangan, dan total gaji bersih setiap karyawan berdasarkan jabatan dan jumlah jam kerja.
+Program pembelian barang dibuat untuk membantu perusahaan atau toko untuk menghitung struk pembelian konsumen, berlaku untuk informasi pembelian yang spesifik
 
 Program ini dibangun menggunakan bahasa Java dengan menerapkan konsep Object-Oriented Programming (OOP) yang terdiri dari tiga kelas utama:
-  1. Karyawan – menyimpan data pribadi, jabatan, dan jam kerja setiap karyawan serta menghitung gaji pokok, tunjangan, dan total gaji.
-  2. Perusahaan – menampung daftar karyawan, menambah data karyawan baru, dan menampilkan laporan gaji semua karyawan.
-  3. Main – menjadi pusat program tempat pengguna memasukkan data karyawan melalui input terminal dan melihat hasil perhitungan gaji.
+  1. Barang – berupa model data untuk menyimpan barang pembeli serta untuk mengatur dan menghitung barang yang ada dalam program. 
+  2. Pembeli – berupa model data pembeli yang akan digunakan untuk mengatur barang-barang yang dibeli dan menampilkan barang tersebut 
+  3. Main – menjadi pusat program tempat pengguna memasukkan nama pembeli, nama barang, harga barang serta jumlah barang
 
-Melalui program ini, pengguna dapat menghitung gaji dengan efisien tanpa perlu menghitung manual.
-Jika karyawan bekerja lebih dari 160 jam, maka sistem otomatis memberikan tunjangan sebesar 10% dari gaji pokok.
+Melalui program ini, konsumen akan mengetahui barang apa saja yang dibeli beserta jumlah dan harga yang telah di total atau per item 
